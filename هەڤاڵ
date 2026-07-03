@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>یاری بلۆکی — Block Puzzle</title>
+<style>
+  body { margin: 0; background: #2b3a8f; display: flex; flex-direction: column; align-items: center; font-family: sans-serif; color: white; }
+  #app { width: 100%; max-width: 480px; padding: 20px; }
+  
+  /* ستایلی دوگمەکان */
+  .ad-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+  }
+  .btn-1 { background: #ff5d5d; }
+  .btn-2 { background: #33c3e0; }
+  
+  #board { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; background: rgba(0,0,0,0.2); padding: 10px; border-radius: 10px; }
+  .cell { width: 100%; aspect-ratio: 1/1; background: #1f2a6b; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<div id="app">
+  <!-- دوگمەی ڕیکلامی یەکەم -->
+  <a href="https://viiukuhe.com/dc/?blockID=426339" class="ad-btn btn-1" target="_blank">بینینی ڕیکلامی ١</a>
+  
+  <!-- دوگمەی ڕیکلامی دووەم -->
+  <a href="https://viiukuhe.com/dc/?blockID=426340" class="ad-btn btn-2" target="_blank">بینینی ڕیکلامی ٢</a>
+
+  <div id="board">
+    <!-- خانەکانی یارییەکە -->
+    <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+    <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+  </div>
+</div>
+
+</body>
+</html>
